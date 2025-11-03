@@ -1,0 +1,89 @@
+#root {
+  margin: 0 auto;
+  padding: 0;
+}
+
+.container {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background-color: #000;
+}
+
+.error {
+  position: absolute;
+  bottom: 20px;
+  left: 0;
+  right: 0;
+  padding: 15px;
+  background-color: rgba(255, 0, 0, 0.8);
+  color: white;
+  text-align: center;
+  border-radius: 8px;
+  max-width: 80%;
+  z-index: 10;
+}
+
+.overlay, .info{
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.overlay::after{
+  content:'';
+  height: 10px;
+  width: 10px;
+  border-left: 90px solid #fbff00;
+  border-bottom: 90px solid #fbff00;
+  border-radius: 0 0 0 50%;
+  background-color: #ff0000;
+  position: absolute;
+  right: 0;
+}
+
+.canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none; /* Чтобы канвас не мешал взаимодействию */
+}
+
+.setting {
+  position: absolute;
+  right: 10px;
+  top: 15px;
+  height: 30px;
+  width: 30px;
+  background-color: #808080;
+  border-radius: 10px;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  opacity: 0.5;
+}
+
+.bl {
+  bottom: 15px;
+  top: auto;
+  left: 20px;
+}
+
+.setting:active {
+  opacity: 1;
+}
